@@ -109,7 +109,7 @@ details[open] summary::after{content:"▴"}
 const $=id=>document.getElementById(id);
 const TOTAL=10,NEED=5;
 // Paste your Google Apps Script web app URL between the quotes (see setup steps)
-const SHEET_URL="";
+const SHEET_URL="https://script.google.com/macros/s/AKfycbwbYqFUKOUO5TlsRoMnluQRjh6BVWT_JegEUZZq1ajbppe5Ms5jSi9x2ZB0BXI8gauI/exec";
 async function postToSheet(session){
   if(!SHEET_URL)return;
   const msg=$("expMsg"),body=JSON.stringify({name:session.name,date:session.date,exportId:session.exportId,times:session.times});
