@@ -199,7 +199,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
 const $=id=>document.getElementById(id);
 const TOTAL=10,NEED=5,BOSS_COST=5;
 // Paste your Google Apps Script web app URL between the quotes (see setup steps)
-const SHEET_URL="";
+const SHEET_URL="https://script.google.com/macros/s/AKfycbwjqHXw1UwWFFeEbe7dQW-jh33qBbYiTM1FSmy_xi6amU34MRYQLVQhsikZUkqB-hza/exec";
 async function postToSheet(session){
   const msg=$("expMsg");
   if(!SHEET_URL){msg.textContent="This page isn’t connected to the class spreadsheet yet, so a file was downloaded instead. Tell your teacher.";return false}
